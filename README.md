@@ -8,6 +8,12 @@ Materia: Organización y Arquitectura de Computadores | Periodo: 2026-2 | Estado
 
 ## Capturas / Demo
 
+Ejecuté `codigo.txt` en MARS 4.5. La salida de la línea de comandos confirma que `$t3` y la palabra en `0x10010040` contienen 505.
+
+![Salida de MARS · Estado 505](docs/screenshots/main.png)
+
+![Código de distribución](docs/screenshots/codigo.png)
+
 [Reporte del análisis](Reporte%20MiniProyecto.pdf) · [Código fuente](codigo.txt)
 
 Traza esperada con los valores iniciales: `$t9 = 135`, `$t0 = 45`, `$t2 = 180` y `estado = 505`. El programa escribe en memoria, sin imprimir en consola.
