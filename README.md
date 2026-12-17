@@ -1,5 +1,65 @@
 # Control de distribución de paquetes
 
+Materia: Organización y Arquitectura de Computadores | Periodo: 2026-2 | Estado: Completado
+
+## Equipo de trabajo
+
+[Briana Chang](https://github.com/brichang625) · [José Gabela](https://github.com/JGabela)
+
+## Capturas / Demo
+
+Ejecuté `codigo.txt` en MARS 4.5. La salida de la línea de comandos confirma que `$t3` y la palabra en `0x10010040` contienen 505.
+
+![Salida de MARS · Estado 505](docs/screenshots/main.png)
+
+![Código de distribución](docs/screenshots/codigo.png)
+
+[Reporte del análisis](Reporte%20MiniProyecto.pdf) · [Código fuente](codigo.txt)
+
+Traza esperada con los valores iniciales: `$t9 = 135`, `$t0 = 45`, `$t2 = 180` y `estado = 505`. El programa escribe en memoria, sin imprimir en consola.
+
+## Funcionalidad
+
+- [x] Cargar las palabras de los dos registros. [Commit](https://github.com/JGabela/MiniProyecto-2/commit/d012717c7006c6b3f27010fef02176d8bd8961be)
+- [x] Calcular resultados intermedios con sumas y restas. [Commit](https://github.com/JGabela/MiniProyecto-2/commit/d012717c7006c6b3f27010fef02176d8bd8961be)
+- [x] Guardar el código de estado según el salto condicional. [Commit](https://github.com/JGabela/MiniProyecto-2/commit/d012717c7006c6b3f27010fef02176d8bd8961be)
+
+## Tecnologías
+
+`MIPS32` | `MARS`
+
+## Ejecución
+
+```bash
+git clone https://github.com/JGabela/MiniProyecto-2.git
+cd MiniProyecto-2
+```
+
+Abre una copia de `codigo.txt` con extensión `.asm` en MARS. Desactiva los saltos retardados, ensambla con F3 y ejecuta paso a paso con F7. Comprueba la palabra señalada por `$s6` después de `sw`. Para probar la otra rama, reinicia y cambia `$t2` a cero justo antes de `beq`.
+
+## Métricas de Progreso
+
+| Indicador | Valor |
+|---|---:|
+| [Commits totales](https://github.com/JGabela/MiniProyecto-2/commits/main/) | 9 |
+| [Issues](https://github.com/JGabela/MiniProyecto-2/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/JGabela/MiniProyecto-2/pulls?q=is%3Apr+is%3Amerged) | 0 / 1 |
+| Cobertura de pruebas | Sin medir |
+| Última actualización | 2026-12-17 |
+
+Rama `main`. Incluye la integración de esta documentación.
+
+## Reflexión y Aprendizajes
+
+- **Habilidades desarrolladas.** Aprendí a rastrear qué instrucción escribe cada registro y qué valor recibe la siguiente operación.
+
+- **Qué funcionó bien.** Seguir la traza mostró que $t9 vale 135 y $t0 vale 45. La suma da 180 y activa la rama que guarda 505.
+
+- **Qué se podría mejorar.** El segundo registro carga 60 en $t1, pero ese valor no participa en la suma final. Revisaría si la intención era combinar ambas cantidades y probaría el caso cero.
+
+- **Conceptos clave aplicados.** Dependencias de datos, instrucciones de carga y escritura, bifurcaciones y segmentación del procesador.
+
+---
+
 **Asignatura:** UCOM250 – Organización y Arquitectura de Computadores  
 **Integrantes:** Briana Chang y José Gabela  
 **Año:** 2026  
