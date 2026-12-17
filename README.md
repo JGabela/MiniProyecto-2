@@ -41,12 +41,12 @@ Abre una copia de `codigo.txt` con extensión `.asm` en MARS. Desactiva los salt
 
 | Indicador | Valor |
 |---|---:|
-| [Commits totales](https://github.com/JGabela/MiniProyecto-2/commits/main/) | 8 |
-| [Issues](https://github.com/JGabela/MiniProyecto-2/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/JGabela/MiniProyecto-2/pulls?q=is%3Apr+is%3Amerged) | 0 / 0 |
+| [Commits totales](https://github.com/JGabela/MiniProyecto-2/commits/main/) | 9 |
+| [Issues](https://github.com/JGabela/MiniProyecto-2/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/JGabela/MiniProyecto-2/pulls?q=is%3Apr+is%3Amerged) | 0 / 1 |
 | Cobertura de pruebas | Sin medir |
 | Última actualización | 2026-12-17 |
 
-Rama `main`. Corte previo a la propuesta de documentación.
+Rama `main`. Incluye la integración de esta documentación.
 
 ## Reflexión y Aprendizajes
 
